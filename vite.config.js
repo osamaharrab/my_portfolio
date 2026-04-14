@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/personal-portfolio/', // اسم الريبو بالضبط مع سلاش بالبداية والنهاية
+  base: '/my_portfolio/', // اسم الريبو بالضبط مع سلاش بالبداية والنهاية
 })
